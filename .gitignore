@@ -1,0 +1,51 @@
+# Freebuff
+.freebuff/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# JAX / ML
+jax_cache/
+*.pkl
+*.npy
+*.npz
+
+# Testing / Coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Results (large files — regenerate with benchmarks)
+results/*.png
+results/*.json
+
+# Logs
+*.log
+
+# PDFs (large binary files)
+*.pdf
